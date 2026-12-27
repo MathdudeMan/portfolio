@@ -7,14 +7,15 @@ import ThemeToggle from './ThemeToggle.astro';
 const textLinks: { label: string; href: string }[] = [
 	{ label: 'Home', href: `${import.meta.env.BASE_URL}/` },
 	{ label: 'Work', href: `${import.meta.env.BASE_URL}/work/` },
-	{ label: 'Contact', href: `${import.meta.env.BASE_URL}/contact/` },
+	// { label: 'About', href: `${import.meta.env.BASE_URL}/about/` },
 ];
 
 /** Icon links to social media — edit these with links to your profiles! */
 const iconLinks: { label: string; href: string; icon: keyof typeof iconPaths }[] = [
-	{ label: 'Twitter', href: 'https://twitter.com/me', icon: 'twitter-logo' },
-	{ label: 'GitHub', href: 'https://github.com/me', icon: 'github-logo' },
-	{ label: 'YouTube', href: 'https://www.youtube.com/@me/', icon: 'youtube-logo' },
+	{ label: 'Instagram', href: 'https://www.instagram.com/mathdudeman621/', icon: 'instagram-logo' },
+	{ label: 'LinkedIn', href: 'https://www.linkedin.com/in/becker-mrb/', icon: 'linkedin-logo' },
+	{ label: 'GitHub', href: 'https://github.com/mathdudeman', icon: 'github-logo' },
+	{ label: 'YouTube', href: 'https://www.youtube.com/@mathdudeman1891', icon: 'youtube-logo' },
 ];
 
 /** Test if a link is pointing to the current page. */
