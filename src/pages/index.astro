@@ -34,8 +34,6 @@ const projects = (await getCollection('work'))
 					<div class="roles">
 						<Pill>AI/ML Engineer</Pill>
 						<Pill>Writer & Speaker</Pill>
-					</div>
-					<div class="roles">
 						<Pill>Music Composition & Production</Pill>
 					</div>
 				</Hero>
@@ -64,7 +62,11 @@ const projects = (await getCollection('work'))
 	}
 
 	.roles {
-		display: none;
+		margin-top: 0.5rem;
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.5rem;
+		justify-content: center;
 	}
 
 	.hero img {
@@ -84,9 +86,7 @@ const projects = (await getCollection('work'))
 		}
 
 		.roles {
-			margin-top: 0.5rem;
-			display: flex;
-			gap: 0.5rem;
+			justify-content: flex-start;
 		}
 
 		.hero img {
