@@ -10,7 +10,7 @@ tags:
   - Computer Vision
 ---
 
-I am employed as a professional AI/ML Developer. Here's one of my side projects:
+I'm an experienced AI/ML and software developer. Here's one of my side projects:
 
 ### AI Air Drumming
 
@@ -18,6 +18,8 @@ Mr. Bean did it with a backing track. I made it real.
 
 I made a new Computer Vision AI model that performs air drumming in real time. See it in action:
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/xfhHbfsMIYc?si=bRbFHkTYR-TnWsLR" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<div class="video-container">
+<iframe src="https://www.youtube.com/embed/xfhHbfsMIYc?si=bRbFHkTYR-TnWsLR" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
 
 Check out the codebase on <a href='https://github.com/MathdudeMan/invisible-drumset-model'>Github</a>.
