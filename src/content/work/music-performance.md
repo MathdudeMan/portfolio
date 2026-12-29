@@ -1,7 +1,7 @@
 ---
 title: Music Performance
 publishDate: 2026-12-28 00:00:00
-img: /assets/drumming-square.jpg
+img: /src/assets/drumming-square.jpg
 img_alt: Matt Becker Drumming Image
 description: |
 tags:

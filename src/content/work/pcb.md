@@ -1,7 +1,7 @@
 ---
 title: PCB Design
 publishDate: 2026-12-27 00:00:00
-img: /assets/train-pcb.jpg
+img: /src/assets/train-pcb.jpg
 img_alt: Train PCB Screenshot
 description: |
 tags:

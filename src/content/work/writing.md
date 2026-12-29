@@ -1,7 +1,7 @@
 ---
 title: Writing & Speaking
 publishDate: 2026-12-28 00:00:00
-img: /assets/wedding-square.jpg
+img: /src/assets/wedding-square.jpg
 img_alt: Matt Becker officiating a wedding.
 description: |
 tags:

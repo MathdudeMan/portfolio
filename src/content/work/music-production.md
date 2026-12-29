@@ -1,7 +1,7 @@
 ---
 title: Music Production
 publishDate: 2026-12-28 00:00:00
-img: /assets/music-prod.png
+img: /src/assets/music-prod.png
 img_alt: Music production screenshot
 description: |
 tags:
