@@ -1,7 +1,7 @@
 ---
 title: Software and AI
 publishDate: 2026-12-28 00:00:00
-img: /src/assets/airdrum.png
+img: ../../assets/airdrum.png
 img_alt: Screenshot of Air Drumming
 description: |
 tags:
