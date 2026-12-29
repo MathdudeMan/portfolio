@@ -11,7 +11,16 @@ const { data, id } = Astro.props.project;
 
 <a class="card" href={`${import.meta.env.BASE_URL}/work/${id}`}>
 	<span class="title">{data.title}</span>
-	<Image src={data.img} alt={data.img_alt || ''} loading="eager" decoding="sync" />
+	<Image
+		src={data.img}
+		alt={data.img_alt || ''}
+		width={800}
+		format="webp"
+		quality={80}
+		loading="eager"
+		decoding="sync"
+		fetchpriority="high"
+	/>
 </a>
 
 <style>
